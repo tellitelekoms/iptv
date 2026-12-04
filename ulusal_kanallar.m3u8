@@ -5,6 +5,9 @@ http://tv-trt1.medya.trt.com.tr/master.m3u8
 #EXTINF:0,TRT1 SD 720
 #EXTVLCOPT:network-caching=1000
 https://tv-trt1.medya.trt.com.tr/master_720.m3u8
+#EXTINF:0,TRT1 yedek
+#EXTVLCOPT:network-caching=1000
+https://trt.daioncdn.net/trt-1/master.m3u8?app=web
 #EXTINF:0,ATV SD 480
 #EXTVLCOPT:network-caching=1000
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/atv/atv_480p.m3u8
@@ -20,6 +23,9 @@ http://dygvideo.dygdigital.com/live/hls/startv4puhu/index.m3u8
 #EXTINF:0,STAR TV
 #EXTVLCOPT:network-caching=1000
 https://dogus.daioncdn.net/startv/startv.m3u8?ce=3&app=1740db13-3ee9-4858-8d2c-b1a9cfaa3718
+#EXTINF:0,STAR TV yedek
+#EXTVLCOPT:network-caching=1000
+https://dogus.daioncdn.net/startv/startv_720p.m3u8?app=a20ac41e-bdc3-4aa1-934d-26b484480ac9
 #EXTINF:0,NOW TV
 #EXTVLCOPT:network-caching=1000
 http://uycyyuuzyh.turknet.ercdn.net/nphindgytw/nowtv/nowtv.m3u8
@@ -56,6 +62,9 @@ http://tv-trthaber.medya.trt.com.tr/master_720.m3u8
 #EXTINF:0, NTV HD
 #EXTVLCOPT:network-caching=1000
 http://dygvideo.dygdigital.com/live/hls/ntv4puhu/playlist.m3u8
+#EXTINF:0, NTV HD yedek
+#EXTVLCOPT:network-caching=1000
+https://dogus.daioncdn.net/ntv/ntv.m3u8?app=ntv_web
 #EXTINF:0, HABER TURK HD
 #EXTVLCOPT:network-caching=1000
 http://ensonhaber-live.ercdn.net/haberturk/haberturk_720p.m3u8
@@ -89,6 +98,9 @@ https://tv-trtturk.medya.trt.com.tr/master_720.m3u8
 #EXTINF:0,KANAL 7
 #EXTVLCOPT:network-caching=1000
 https://kanal7-live.daioncdn.net/kanal7/kanal7_1080p.m3u8
+#EXTINF:0,KANAL 7
+#EXTVLCOPT:network-caching=1000
+https://kanal7-live.daioncdn.net/kanal7/kanal7_1080p.m3u8#all
 #EXTINF:0,BEYAZ TV
 #EXTVLCOPT:network-caching=1000
 https://beyaztv-live.daioncdn.net/beyaztv/beyaztv.m3u8
@@ -98,6 +110,9 @@ https://tv-trthaber.medya.trt.com.tr/master_720.m3u8
 #EXTINF:0,HABERTURK
 #EXTVLCOPT:network-caching=1000
 https://rmtftbjlne.turknet.ercdn.net/bpeytmnqyp/haberturktv/haberturktv_1080p.m3u8
+#EXTINF:0,CNN TURK
+#EXTVLCOPT:network-caching=1000
+http://85.117.61.84/cnnturk/index.m3u8#all
 #EXTINF:0,TRT COCUK
 #EXTVLCOPT:network-caching=1000
 https://tv-trtcocuk.medya.trt.com.tr/master_720.m3u8
