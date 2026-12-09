@@ -77,9 +77,3 @@ https://tv.ensonhaber.com/haberglobal/haberglobal.m3u8#all
 https://canli.tgrthaber.com/tgrt.m3u8#all
 #EXTINF:-1 tvg-name="Kanal 3" tvg-logo="https://i.imgur.com/eXErSv0.png",Kanal 3
 https://live.artidijitalmedya.com/artidijital_kanal3/kanal3/playlist.m3u8#all
-#EXTINF:0,TRT TURK HD
-#EXTVLCOPT:network-caching=1000
-http://tv-trtturk.medya.trt.com.tr/master_720.m3u8
-#EXTINF:0,TRT COCUK
-#EXTVLCOPT:network-caching=1000
-https://tv-trtcocuk.medya.trt.com.tr/master_720.m3u8
