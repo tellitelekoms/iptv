@@ -1,4 +1,4 @@
-#EXTM3U
+#EXTM3U #EXTM3U url-tvg="https://epgshare01.online/epgshare01/epg_ripper_TR1.xml.gz" x-tvg-url="https://epgshare01.online/epgshare01/epg_ripper_TR1.xml.gz"
 #EXTINF:0,TRT1 HD
 #EXTVLCOPT:network-caching=1000
 http://tv-trt1.medya.trt.com.tr/master.m3u8
@@ -16,7 +16,7 @@ https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/atv/atv_480p.m3u8
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/atv/atv_720p.m3u8
 #EXTINF:0,ATV HD 1080
 #EXTVLCOPT:network-caching=1000
-https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/atv/atv.m3u8
+https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/atv/atv.m3u8#all
 #EXTINF:0,STAR SD
 #EXTVLCOPT:network-caching=1000
 http://dygvideo.dygdigital.com/live/hls/startv4puhu/index.m3u8
@@ -26,9 +26,6 @@ https://dogus.daioncdn.net/startv/startv.m3u8?ce=3&app=1740db13-3ee9-4858-8d2c-b
 #EXTINF:0,STAR TV yedek
 #EXTVLCOPT:network-caching=1000
 https://dogus.daioncdn.net/startv/startv_720p.m3u8?app=a20ac41e-bdc3-4aa1-934d-26b484480ac9
-#EXTINF:0,NOW TV
-#EXTVLCOPT:network-caching=1000
-https://uycyyuuzyh.turknet.ercdn.net/nphindgytw/nowtv/nowtv.m3u8#all
 #EXTINF:0,SHOW TV HD
 #EXTVLCOPT:network-caching=1000
 https://ciner.daioncdn.net/showtv/showtv.m3u8?ce=3&app=4bc856ef-4c68-4a94-bc87-37dfaaa66558#all
@@ -41,24 +38,27 @@ https://demiroren.daioncdn.net/kanald/kanald.m3u8?app=kanald_web&ce=3
 #EXTINF:0, KANAL D
 #EXTVLCOPT:network-caching=1000
 http://live.duhnet.tv/S2/HLS_LIVE/kanalddainp/playlist.m3u8
-#EXTINF:0,BEYAZ TV
-#EXTVLCOPT:network-caching=1000
-https://beyaztv-live.daioncdn.net/beyaztv/beyaztv.m3u8
-#EXTINF:0,KANAL 7 HD
-#EXTVLCOPT:network-caching=1000
-https://kanal7-live.daioncdn.net/kanal7/kanal7_1080p.m3u8
-#EXTINF:0, KANAL 7 SD
-#EXTVLCOPT:network-caching=1000
-http://yurhnwtpys.turknet.ercdn.net/cvmbjbpmdx/kanal7/kanal7.m3u8
 #EXTINF:0,TV 8 SD 480
 #EXTVLCOPT:network-caching=1000
 https://rkhubpaomb.turknet.ercdn.net/fwjkgpasof/tv8/tv8_480p.m3u8
 #EXTINF:0,TV 8 HD
 #EXTVLCOPT:network-caching=1000
 https://rkhubpaomb.turknet.ercdn.net/fwjkgpasof/tv8/tv8_1080p.m3u8
+#EXTINF:0,KANAL 7 HD
+#EXTVLCOPT:network-caching=1000
+https://kanal7-live.daioncdn.net/kanal7/kanal7_1080p.m3u8
+#EXTINF:0, KANAL 7 SD
+#EXTVLCOPT:network-caching=1000
+http://yurhnwtpys.turknet.ercdn.net/cvmbjbpmdx/kanal7/kanal7.m3u8
 #EXTINF:0, TV5 TR HD
 #EXTVLCOPT:network-caching=1000
 https://ip252.ozelip.com:1936/protv5/protv5/playlist.m3u8
+#EXTINF:0,NOW TV
+#EXTVLCOPT:network-caching=1000
+https://uycyyuuzyh.turknet.ercdn.net/nphindgytw/nowtv/nowtv.m3u8
+#EXTINF:0,BEYAZ TV
+#EXTVLCOPT:network-caching=1000
+https://beyaztv-live.daioncdn.net/beyaztv/beyaztv.m3u8
 #EXTINF:0,TRT HABER
 #EXTVLCOPT:network-caching=1000
 http://tv-trthaber.medya.trt.com.tr/master_720.m3u8
@@ -71,30 +71,12 @@ https://dogus.daioncdn.net/ntv/ntv.m3u8?app=ntv_web
 #EXTINF:0, HABER TURK HD
 #EXTVLCOPT:network-caching=1000
 http://ensonhaber-live.ercdn.net/haberturk/haberturk_720p.m3u8
-#EXTINF:0,TRT TURK HD
-#EXTVLCOPT:network-caching=1000
-http://tv-trtturk.medya.trt.com.tr/master_720.m3u8
-#EXTINF:0,TRT COCUK
-#EXTVLCOPT:network-caching=1000
-https://tv-trtcocuk.medya.trt.com.tr/master_720.m3u8
 #EXTINF:0,NOW TV
 #EXTVLCOPT:network-caching=1000
 https://uycyyuuzyh.turknet.ercdn.net/nphindgytw/nowtv/nowtv.m3u8
 #EXTINF:0,Halk TV
 #EXTVLCOPT:network-caching=1000
 https://halktv-live.daioncdn.net/halktv/halktv_1080p.m3u8
-#EXTINF:0,TRT TURK
-#EXTVLCOPT:network-caching=1000
-https://tv-trtturk.medya.trt.com.tr/master_720.m3u8
-#EXTINF:0,KANAL 7 SD
-#EXTVLCOPT:network-caching=1000
-https://kanal7-live.daioncdn.net/kanal7/kanal7_480p.m3u8
-#EXTINF:0,KANAL 7 HD
-#EXTVLCOPT:network-caching=1000
-https://kanal7-live.daioncdn.net/kanal7/kanal7_1080p.m3u8#all
-#EXTINF:0,BEYAZ TV
-#EXTVLCOPT:network-caching=1000
-https://beyaztv-live.daioncdn.net/beyaztv/beyaztv.m3u8
 #EXTINF:0,TRT HABER
 #EXTVLCOPT:network-caching=1000
 https://tv-trthaber.medya.trt.com.tr/master_720.m3u8
@@ -110,12 +92,15 @@ https://tv-trtcocuk.medya.trt.com.tr/master_720.m3u8
 #EXTINF:0,HABER GLOBAL
 #EXTVLCOPT:network-caching=1000
 https://tv.ensonhaber.com/haberglobal/haberglobal_720p.m3u8
+#EXTINF:0,TRT TURK HD
+#EXTVLCOPT:network-caching=1000
+http://tv-trtturk.medya.trt.com.tr/master_720.m3u8
+#EXTINF:0,TRT COCUK
+#EXTVLCOPT:network-caching=1000
+https://tv-trtcocuk.medya.trt.com.tr/master_720.m3u8
 #EXTINF:0,KANAL 3
 #EXTVLCOPT:network-caching=1000
 https://live.artidijitalmedya.com/artidijital_kanal3/kanal3/playlist.m3u8
 #EXTINF:0,TGRT HABER
 #EXTVLCOPT:network-caching=1000
 https://canli.tgrthaber.com/tgrt.m3u8
-#EXTINF:0,TRT 4K
-#EXTVLCOPT:network-caching=1000
-http://c3921155.edmonst.net/iptv/DVHP2VB5QXL7UC/4001/index.m3u8
