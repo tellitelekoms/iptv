@@ -91,6 +91,6 @@ https://halktv-live.daioncdn.net/halktv/halktv_1080p.m3u8#all
 https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/szchd.m3u8#all
 #EXTINF:-1 tvg-name="Koza tv" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/turkey/koza-tv-tr.png",Koza Tv
 https://live.artidijitalmedya.com/artidijital_kozatv/kozatv/playlist.m3u8
-#EXTINF:-1 tvg-name="TV3 tv" tvg-logo="https://imgur.com/a/tv3-K0rybCp",TV3
+#EXTINF:-1 tvg-name="TV3 tv" tvg-logo="https://i.imgur.com/0l4cBkl.jpeg",TV3
 #EXTVLCOPT:network-caching=1000
 https://live.artidijitalmedya.com/artidijital_tv3/tv3/playlist.m3u8
