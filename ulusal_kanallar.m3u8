@@ -1,5 +1,5 @@
-#EXTM3U url-tvg="https://iptv-epg.org/files/epg-tr.xml.gz" x-tvg-url="https://iptv-epg.org/files/epg-tr.xml.gz"
-#EXTINF:-1 tvg-id="TRT.1.HD.tr" tvg-name="TRT 1" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/turkey/trt-1-tr.png",TRT 1
+#EXTM3U url-tvg="https://iptv-epg.org/files/epg-tr.xml.gz"
+#EXTINF:-1 tvg-id="TRT.1.HD.tr" tvg-name="TRT 1" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/turkey/trt-1-tr.png",TRT 1 HD
 https://tv-trt1.medya.trt.com.tr/master.m3u8#all
 #EXTINF:-1 tvg-id="TRT.1.HD.tr" tvg-name="TRT 1" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/turkey/trt-1-tr.png",TRT1 SD 720
 #EXTVLCOPT:network-caching=1000
@@ -49,8 +49,11 @@ https://ip252.ozelip.com:1936/protv5/protv5/playlist.m3u8
 https://uycyyuuzyh.turknet.ercdn.net/nphindgytw/nowtv/nowtv.m3u8#all
 #EXTINF:-1 tvg-id="BEYAZ.TV.HD.tr" tvg-name="Beyaz TV" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/turkey/beyaz-tv-tr.png",Beyaz TV
 https://beyaztv-live.daioncdn.net/beyaztv/beyaztv.m3u8#all
-#EXTINF:-1 tvg-id="TRT.HABER.HD.tr" tvg-name="TRT Haber" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/turkey/trt-haber-tr.png",TRT Haber
+#EXTINF:-1 tvg-id="TRT.HABER.HD.tr" tvg-name="TRT Haber" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/turkey/trt-haber-tr.png",TRT Haber HD
 https://tv-trthaber.medya.trt.com.tr/master.m3u8#all
+#EXTINF:-1 tvg-id="TRT.HABER.HD.tr" tvg-name="TRT Haber" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/turkey/trt-haber-tr.png",TRT Haber 480
+#EXTVLCOPT:network-caching=1000
+https://tv-trthaber.medya.trt.com.tr/master_480.m3u8
 #EXTINF:-1 tvg-id="NTV.HD.tr" tvg-name="NTV" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/turkey/ntv-tr.png",NTV HD
 #EXTVLCOPT:network-caching=1000
 http://dygvideo.dygdigital.com/live/hls/ntv4puhu/playlist.m3u8
