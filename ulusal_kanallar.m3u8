@@ -1,76 +1,4 @@
-tellitelekoms
-iptv
-Repository navigation
-Code
-Issues
-Pull requests
-Actions
-Projects
-Wiki
-Security and quality
-Insights
-Settings
-Files
-Go to file
-t
-T
-ulusal_kanallar.m3u8
-iptv
-/
-ulusal_kanallar.m3u8
-in
-main
-
-Edit
-
-Preview
-Indent mode
-
-Spaces
-Indent size
-
-2
-Line wrap mode
-
-No wrap
-Editing ulusal_kanallar.m3u8 file contents
-1
-2
-3
-4
-5
-6
-7
-8
-9
-10
-11
-12
-13
-14
-15
-16
-17
-18
-19
-20
-21
-22
-23
-24
-25
-26
-27
-28
-29
-30
-31
-32
-33
-34
-35
-36
-#EXTM3U  url-tvg="https://https://epgshare01.online/epgshare01/epg_ripper_TR1.xml.gz  " x-tvg-url="https://https://epgshare01.online/epgshare01/epg_ripper_TR1.xml.gz   "
+#EXTM3U  url-tvg="https://epgshare01.online/epgshare01/epg_ripper_TR1.xml.gz  " x-tvg-url="https://epgshare01.online/epgshare01/epg_ripper_TR1.xml.gz   "
 #EXTINF:-1 tvg-id="TRT.1.HD.tr" tvg-name="TRT 1" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/turkey/trt-1-tr.png",TRT 1 HD
 https://trt.daioncdn.net/trt-1/master_1080.m3u8?app=web
 #EXTINF:-1 tvg-id="TRT.1.HD.tr" tvg-name="TRT 1" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/turkey/trt-1-tr.png",TRT1 SD 720
@@ -106,4 +34,95 @@ https://rmtftbjlne.turknet.ercdn.net/bpeytmnqyp/showtv/showtv_1080p.m3u8
 #EXTINF:-1 tvg-id="KANAL.D.HD.tr" tvg-name="Kanal D" tvg-logo="https://i.imgur.com/9o1atM6.png",Kanal D
 https://demiroren.daioncdn.net/kanald/kanald.m3u8?app=kanald_web&ce=3#all
 #EXTINF:-1 tvg-id="KANAL.D.HD.tr" tvg-name="Kanal D" tvg-logo="https://i.imgur.com/9o1atM6.png",KANAL D
-Use Control + Shift + m to toggle the tab key moving focus. Alternatively, use esc then tab to move to the next interactive element on the page.
+#EXTVLCOPT:network-caching=1000
+http://live.duhnet.tv/S2/HLS_LIVE/kanalddainp/playlist.m3u8
+#EXTINF:-1 tvg-id="TV8.HD.tr" tvg-name="TV8" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/turkey/tv8-tr.png",TV 8 SD 480
+#EXTVLCOPT:network-caching=1000
+https://rkhubpaomb.turknet.ercdn.net/fwjkgpasof/tv8/tv8_480p.m3u8
+#EXTINF:-1 tvg-id="TV8.HD.tr" tvg-name="TV8" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/turkey/tv8-tr.png",TV 8 HD
+#EXTVLCOPT:network-caching=1000
+https://rkhubpaomb.turknet.ercdn.net/fwjkgpasof/tv8/tv8_1080p.m3u8
+#EXTINF:-1 tvg-id="KANAL.7.HD.tr" tvg-name="Kanal 7" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/turkey/kanal-7-tr.png",Kanal 7 HD
+#EXTVLCOPT:network-caching=1000
+https://kanal7-live.daioncdn.net/kanal7/kanal7_1080p.m3u8#all
+#EXTINF:-1 tvg-id="KANAL.7.HD.tr" tvg-name="Kanal 7" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/turkey/kanal-7-tr.png",KANAL 7 SD
+#EXTVLCOPT:network-caching=1000
+http://yurhnwtpys.turknet.ercdn.net/cvmbjbpmdx/kanal7/kanal7.m3u8
+#EXTINF:-1 tvg-id="TV5.HD.tr" tvg-name="TV 5" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/turkey/tv5-tr.png",TV5 Haber
+#EXTVLCOPT:network-caching=1000
+https://ip252.ozelip.com:1936/protv5/protv5/playlist.m3u8
+#EXTINF:-1 tvg-id="TV5.HD.tr" tvg-name="TV 5" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/turkey/tv5-tr.png",TV5 Haber yedek
+#EXTVLCOPT:network-caching=1000
+http://193.235.65.225:9985/stream/channelid/1066531531?profile=pass
+#EXTINF:-1 tvg-id="FOX.HD.tr" tvg-name="NOW" tvg-logo="https://i.imgur.com/5EYjWK7.png",NOW
+#EXTVLCOPT:network-caching=1000
+https://uycyyuuzyh.turknet.ercdn.net/nphindgytw/nowtv/nowtv.m3u8#all
+#EXTINF:-1 tvg-id="BEYAZ.TV.HD.tr" tvg-name="Beyaz TV" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/turkey/beyaz-tv-tr.png",Beyaz TV
+#EXTVLCOPT:network-caching=1000
+https://beyaztv-live.daioncdn.net/beyaztv/beyaztv.m3u8#all
+#EXTINF:-1 tvg-id="TRT.HABER.HD.tr" tvg-name="TRT Haber" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/turkey/trt-haber-tr.png",TRT Haber HD
+#EXTVLCOPT:network-caching=1000
+https://tv-trthaber.medya.trt.com.tr/master.m3u8#all
+#EXTINF:-1 tvg-id="TRT.HABER.HD.tr" tvg-name="TRT Haber" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/turkey/trt-haber-tr.png",TRT Haber 480
+#EXTVLCOPT:network-caching=1000
+https://tv-trthaber.medya.trt.com.tr/master_480.m3u8
+#EXTINF:-1 tvg-id="NTV.HD.tr" tvg-name="NTV" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/turkey/ntv-tr.png",NTV HD
+#EXTVLCOPT:network-caching=1000
+http://dygvideo.dygdigital.com/live/hls/ntv4puhu/playlist.m3u8
+#EXTINF:-1 tvg-id="NTV.HD.tr" tvg-name="NTV" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/turkey/ntv-tr.png",NTV HD yedek
+#EXTVLCOPT:network-caching=1000
+https://dogus.daioncdn.net/ntv/ntv.m3u8?app=ntv_web
+#EXTINF:-1 tvg-id="HABERTÜRK.tr" tvg-name="Habertürk TV" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/turkey/haberturk-tr.png",Habertürk TV
+#EXTVLCOPT:network-caching=1000
+https://tv.ensonhaber.com/haberturk/haberturk.m3u8#all
+#EXTINF:-1 tvg-id="HABERTÜRK.tr" tvg-name="Habertürk TV" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/turkey/haberturk-tr.png",HABERTURK yedek
+#EXTVLCOPT:network-caching=1000
+https://rmtftbjlne.turknet.ercdn.net/bpeytmnqyp/haberturktv/haberturktv_1080p.m3u8
+#EXTINF:-1 tvg-id="BloombergHT.tr" tvg-logo="http://assets.tvcdn.net/2a1808ad-733e-4223-a8b3-34be18ef21f9.png",Bloomberg HT
+#EXTVLCOPT:network-caching=1000
+https://ciner.daioncdn.net/bloomberght/bloomberght.m3u8
+#EXTINF:-1 tvg-name="CNN Turk" tvg-logo="https://i.ibb.co/bFsmkwJ/cnn-turk.png", CNN Turk
+#EXTVLCOPT:network-caching=1000
+http://85.117.61.84/cnnturk/index.m3u8#all
+#EXTINF:-1 tvg-name="TV100" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/turkey/tv100-tr.png",TV100
+#EXTVLCOPT:network-caching=1000
+https://tv.ensonhaber.com/tv100/tv100.m3u8#all
+#EXTINF:-1 tvg-name="Haber Global" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/turkey/haber-global-tr.png",Haber Global
+#EXTVLCOPT:network-caching=1000
+https://tv.ensonhaber.com/haberglobal/haberglobal.m3u8#all
+#EXTINF:-1 tvg-id="TGRT.HABER.tr" tvg-name="TGRT Haber" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/turkey/tgrt-haber-tr.png",TGRT Haber
+#EXTVLCOPT:network-caching=1000
+https://canli.tgrthaber.com/tgrt.m3u8#all
+#EXTINF:-1 tvg-name="MAKKAH TV" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQJCVPXXnt4LxrLpCI6sRKfYu0bZkjHUg1WkQ&s",MAKKAH TV
+#EXTVLCOPT:network-caching=1000
+https://live.kwikmotion.com/sbrksaquranradiolive/srpksaquranradio/playlist.m3u8#all
+#EXTINF:-1 tvg-name="Halk TV" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/turkey/halk-tv-tr.png",Halk TV
+#EXTVLCOPT:network-caching=1000
+https://halktv-live.daioncdn.net/halktv/halktv_1080p.m3u8#all
+#EXTINF:-1 tvg-name="Sozcu TV" tvg-logo="https://i.imgur.com/BxpdvsG.png",Sozcu TV
+#EXTVLCOPT:network-caching=1000
+https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/szchd.m3u8#all
+#EXTINF:-1 tvg-name="Koza tv" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/turkey/koza-tv-tr.png",Koza Tv
+#EXTVLCOPT:network-caching=1000
+https://live.artidijitalmedya.com/artidijital_kozatv/kozatv/playlist.m3u8
+#EXTINF:-1 tvg-id="KRT.tr" tvg-name="KRT TV" tvg-logo="https://i.imgur.com/9ZKqdQJ.png",KRT TV
+#EXTVLCOPT:network-caching=1000
+https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/krthd.m3u8#all
+#EXTINF:-1 tvg-name="TV3 tv" tvg-logo="https://i.imgur.com/DDKoOyf.png",TV3
+#EXTVLCOPT:network-caching=1000
+https://live.artidijitalmedya.com/artidijital_tv3/tv3/playlist.m3u8
+#EXTINF:-1 tvg-name="TV 42" tvg-logo="https://www.tv42.com.tr/logo.png",TV 42
+#EXTVLCOPT:network-caching=1000
+https://canliyayin.tv42.com.tr/memfs/0c8c4bc7-550a-4239-8e3d-6f4d768391bb.m3u8#all
+#EXTINF:-1 tvg-id="TRT.TÜRK.tr" tvg-name="TRT Türk" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/turkey/trt-turk-tr.png",TRT Türk
+#EXTVLCOPT:network-caching=1000
+https://tv-trtturk.medya.trt.com.tr/master.m3u8#all
+#EXTINF:-1 tvg-id="TRT.SPOR.HD.tr" tvg-name="TRT Spor" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/turkey/trt-spor-tr.png",TRT Spor
+#EXTVLCOPT:network-caching=1000
+https://tv-trtspor1.medya.trt.com.tr/master.m3u8#all
+#EXTINF:-1 tvg-id="TRT.Cocuk.HD.tr" tvg-name="TRT Cocuk" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/turkey/trt-cocuk-tr.png",TRT COCUK
+#EXTVLCOPT:network-caching=1000
+https://tv-trtcocuk.medya.trt.com.tr/master_720.m3u8
+#EXTINF:-1 tvg-id="MİNİKA.ÇOCUK.tr" tvg-name="Minika Çocuk" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/turkey/minika-cocuk-tr.png",Minika Çocuk
+#EXTVLCOPT:network-caching=1000
+https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/minikago_cocuk/minikago_cocuk.m3u8#all
