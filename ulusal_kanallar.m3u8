@@ -62,7 +62,7 @@ http://yurhnwtpys.turknet.ercdn.net/cvmbjbpmdx/kanal7/kanal7.m3u8
 #EXTINF:-1 tvg-id="TV5.tr" tvg-name="TV5.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/turkey/tv5-tr.png",TV5 Haber
 #EXTVLCOPT:network-caching=1000
 https://ip252.ozelip.com:1936/protv5/protv5/playlist.m3u8
-#EXTINF:-1 tvg-id="TV5.tr" tvg-name="TV 5" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/turkey/tv5-tr.png",TV5 Haber yedek
+#EXTINF:-1 tvg-id="TV5.tr" tvg-name="TV5.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/turkey/tv5-tr.png",TV5 Haber yedek
 #EXTVLCOPT:network-caching=1000
 http://193.235.65.225:9985/stream/channelid/1066531531?profile=pass
 #EXTINF:-1 tvg-id="FOX.HD.tr" tvg-name="NOW" tvg-logo="https://i.imgur.com/5EYjWK7.png",NOW
