@@ -101,7 +101,7 @@ http://85.117.61.84/cnnturk/index.m3u8#all
 #EXTINF:-1 tvg-id="TV100.tr" tvg-name="TV100" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/turkey/tv100-tr.png",TV100
 #EXTVLCOPT:network-caching=1000
 https://tv.ensonhaber.com/tv100/tv100.m3u8#all
-#EXTINF:-1 tvg-id="HABER.GLOBAL.HD.tr tvg-name="HABER GLOBAL HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/turkey/haber-global-tr.png",Haber Global
+#EXTINF:-1 tvg-id="HaberGlobal.tr" tvg-name="Haber Global" tvg-logo="https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/haberglobal.png",Haber Global HD
 #EXTVLCOPT:network-caching=1000
 https://tv.ensonhaber.com/haberglobal/haberglobal.m3u8#all
 #EXTINF:-1 tvg-id="TGRT.HABER.tr" tvg-name="TGRT HABER HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/turkey/tgrt-haber-tr.png",TGRT Haber
