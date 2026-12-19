@@ -134,8 +134,12 @@ https://tv-trtturk.medya.trt.com.tr/master.m3u8#all
 #EXTINF:-1 tvg-id="TRT.SPOR.HD.tr" tvg-name="TRT SPOR HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/turkey/trt-spor-tr.png",TRT Spor
 #EXTVLCOPT:network-caching=1000
 https://tv-trtspor1.medya.trt.com.tr/master.m3u8#all
-#EXTINF:-1 tvg-id="beINSports1.tr" tvg-name="BeIN Sports 1 HD" tvg-logo="https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/beinsports.png" tvg-backup="https://alemdar.e56334ad5bbbc0ca4c80f717246c2500.cfd/mdalemdar/bein1/index.m3u8",BeIN Sports 1 HD
+#EXTINF:-1 tvg-id="beINSports1.tr" tvg-name="BeIN Sports 1 HD" tvg-logo="https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/beinsports.png",BeIN Sports 1 HD
+#EXTVLCOPT:network-caching=1000
 https://andro.evrenesoglu101.click/checklist/androstreamlivebs1.m3u8
+#EXTINF:-1 tvg-id="beINSports2.tr" tvg-name="BeIN Sports 2 HD" tvg-logo="https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/beinsports.png",BeIN Sports 2 HD
+#EXTVLCOPT:network-caching=1000
+https://andro.evrenesoglu101.click/checklist/androstreamlivebs2.m3u8
 #EXTINF:-1 tvg-id="EuroSport1.tr" tvg-name="Euro Sport 1 HD" tvg-logo="https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/eurosport.png",Euro Sport 1 HD
 #EXTVLCOPT:network-caching=1000
 https://andro.evrenesoglu101.click/checklist/androstreamlivees1.m3u8
