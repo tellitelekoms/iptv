@@ -1,4 +1,4 @@
-#EXTM3U  #EXTM3U  url-tvg="https://epgshare01.online/epgshare01/epg_ripper_TR1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_TR3.xml.gz"
+#EXTM3U  #EXTM3U  url-tvg="https://epgshare01.online/epgshare01/epg_ripper_TR1.xml.gz"
 #EXTINF:-1 tvg-id="TRT.1.HD.tr" tvg-name="TRT 1" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/turkey/trt-1-tr.png",TRT 1 HD
 #EXTVLCOPT:network-caching=1000
 https://trt.daioncdn.net/trt-1/master.m3u8?app=clean
