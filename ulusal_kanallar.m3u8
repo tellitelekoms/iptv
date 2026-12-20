@@ -52,7 +52,7 @@ https://rkhubpaomb.turknet.ercdn.net/fwjkgpasof/tv8/tv8_480p.m3u8
 https://rkhubpaomb.turknet.ercdn.net/fwjkgpasof/tv8/tv8_720p.m3u8
 #EXTINF:-1 tvg-id="TV8.HD.tr" tvg-name="TV8 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/turkey/tv8-tr.png",TV 8 HD 1080
 #EXTVLCOPT:network-caching=1000
-https://tv8.daioncdn.net/tv8/tv8.m3u8?app=tv8_web
+https://rkhubpaomb.turknet.ercdn.net/fwjkgpasof/tv8/tv8_1080p.m3u8
 #EXTINF:-1 tvg-id="KANAL.7.HD.tr" tvg-name="KANAL 7 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/turkey/kanal-7-tr.png",Kanal 7 HD
 #EXTVLCOPT:network-caching=1000
 https://kanal7-live.daioncdn.net/kanal7/kanal7.m3u8#all
