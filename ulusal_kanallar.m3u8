@@ -65,7 +65,7 @@ https://ip252.ozelip.com:1936/protv5/protv5/playlist.m3u8
 #EXTINF:-1 tvg-id="TV5.tr" tvg-name="TV5" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/turkey/tv5-tr.png",TV5 Haber yedek
 #EXTVLCOPT:network-caching=1000
 http://193.235.65.225:9985/stream/channelid/1066531531?profile=pass
-#EXTINF:-1 tvg-id="DIYANET.tr" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/Diyanet_TV_logo.svg/512px-Diyanet_TV_logo.svg.png",Diyanet TV HD
+#EXTINF:-1 tvg-id="DIYANET.tr" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Diyanet_TV_logo.svg/1280px-Diyanet_TV_logo.svg.png?utm_source=ff.wikipedia.org&utm_campaign=index&utm_content=thumbnail",Diyanet TV HD
 #EXTVLCOPT:network-caching=1000
 https://eustr73.mediatriple.net/videoonlylive/mtikoimxnztxlive/broadcast_5e3bf95a47e07.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="NOW.tr" tvg-name="NOW" tvg-logo="https://i.imgur.com/5EYjWK7.png",NOW
