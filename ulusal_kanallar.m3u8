@@ -65,6 +65,9 @@ https://ip252.ozelip.com:1936/protv5/protv5/playlist.m3u8
 #EXTINF:-1 tvg-id="TV5.tr" tvg-name="TV5" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/turkey/tv5-tr.png",TV5 Haber yedek
 #EXTVLCOPT:network-caching=1000
 http://193.235.65.225:9985/stream/channelid/1066531531?profile=pass
+#EXTINF:-1 tvg-id="DIYANET.tr" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/Diyanet_TV_logo.svg/512px-Diyanet_TV_logo.svg.png",Diyanet TV HD
+#EXTVLCOPT:network-caching=1000
+https://eustr73.mediatriple.net/videoonlylive/mtikoimxnztxlive/broadcast_5e3bf95a47e07.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="NOW.tr" tvg-name="NOW" tvg-logo="https://i.imgur.com/5EYjWK7.png",NOW
 #EXTVLCOPT:network-caching=1000
 https://uycyyuuzyh.turknet.ercdn.net/nphindgytw/nowtv/nowtv.m3u8#all
@@ -121,7 +124,7 @@ https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/s
 https://live.artidijitalmedya.com/artidijital_kozatv/kozatv/playlist.m3u8
 #EXTINF:-1 tvg-id="KRT.TV.tr" tvg-name="KRT TV" tvg-logo="https://i.imgur.com/9ZKqdQJ.png",KRT TV
 #EXTVLCOPT:network-caching=1000
-https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/krthd.m3u8#all
+http://193.235.65.225:9985/stream/channelid/1808805075?profile=pass
 #EXTINF:-1 tvg-id="TV3.TV.tr" tvg-name="TV3 TV" tvg-logo="https://i.imgur.com/DDKoOyf.png",TV3
 #EXTVLCOPT:network-caching=1000
 https://live.artidijitalmedya.com/artidijital_tv3/tv3/playlist.m3u8
@@ -152,6 +155,9 @@ https://tv-trtcocuk.medya.trt.com.tr/master_720.m3u8
 #EXTINF:-1 tvg-id="MİNİKA.ÇOCUK.tr" tvg-name="MİNİKA ÇOCUK" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/turkey/minika-cocuk-tr.png",Minika Çocuk
 #EXTVLCOPT:network-caching=1000
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/minikago_cocuk/minikago_cocuk.m3u8#all
+#EXTINF:-1 tvg-id="TRT.BELGESEL.HD.tr" tvg-logo="http://assets.tvcdn.net/1da7293b-5598-4e00-a5f8-3bd327af9467.png",TRT BELGESEL
+#EXTVLCOPT:network-caching=1000
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/LVFGLXHUW45A8PBECGUURD6K/6852/index.m3u8
 #EXTINF:-1 tvg-id="TRTMuzik.tr" tvg-name="TRTMuzik.tr" tvg-logo="https://i.ibb.co/4gbPpzC/trt-muzik.png",TRT Müzik
 #EXTVLCOPT:network-caching=1000
 https://tv-trtmuzik.medya.trt.com.tr/master_720.m3u8
